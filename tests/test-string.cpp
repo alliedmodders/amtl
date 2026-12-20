@@ -109,6 +109,12 @@ TEST(String, Case) {
     const char* str = "samPle1.com";
     EXPECT_EQ(Uppercase(str), "SAMPLE1.COM");
     EXPECT_EQ(Lowercase(str), "sample1.com");
+    EXPECT_EQ(ToLower('A'), 'a');
+    EXPECT_EQ(ToLower('a'), 'a');
+    EXPECT_EQ(ToLower('0'), '0');
+    EXPECT_EQ(ToUpper('a'), 'A');
+    EXPECT_EQ(ToUpper('A'), 'A');
+    EXPECT_EQ(ToUpper('0'), '0');
 
     EXPECT_EQ(Lowercase(""), "");
 }

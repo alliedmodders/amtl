@@ -321,17 +321,25 @@ Join(const std::vector<std::string>& pieces, const char* sep)
     return buffer;
 }
 
+static inline char ToUpper(char c) {
+    return toupper(static_cast<unsigned char>(c));
+}
+
+static inline char ToLower(char c) {
+    return tolower(static_cast<unsigned char>(c));
+}
+
 static inline std::string Uppercase(const char* str) {
     std::string result(str);
     for (size_t i = 0; i < result.size(); i++)
-        result[i] = toupper(result[i]);
+        result[i] = ToUpper(result[i]);
     return result;
 }
 
 static inline std::string Lowercase(const char* str) {
     std::string result(str);
     for (size_t i = 0; i < result.size(); i++)
-        result[i] = tolower(result[i]);
+        result[i] = ToLower(result[i]);
     return result;
 }
 
